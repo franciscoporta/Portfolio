@@ -3,12 +3,13 @@
     "home": "Home",
     "about": "About",
     "skills": "Skills",
-    "projects": "Projects"
+    "projects": "Projects",
+    "contact": "Contact"
   },
   "hero": {
-    "creative": "Creative",
-    "subtitle": "Digital Developer",
-    "description": "Full Stack Developer focused on Front End with more than 2 years of experience. Specialized in React, Node.js and modern technologies. Committed to code quality and teamwork.",
+    "creative": "Francisco Porta",
+    "subtitle": "Full Stack Developer",
+    "description": "Full Stack Developer since 2021, focused on React, TypeScript and NestJS. I design APIs, microservices and scalable frontends, and integrate LLMs via API and RAG into real products.",
     "tags": {
       "innovative": "✨ Innovative",
       "fast": "🚀 Fast",
@@ -21,84 +22,95 @@
     }
   },
   "about": {
-    "title": "My Story",
-    "subtitle": "More than code, I create experiences that transform ideas into digital reality",
+    "title": "Who I am",
+    "subtitle": "Full stack developer, focused on product and maintainable code.",
     "mission": {
       "title": "My Mission",
-      "description": "As a Full Stack Developer focused on Front End, I am committed to code quality and long-term scalability of applications. Every line I write has a purpose: to create digital experiences that truly matter and endure."
+      "description": "I enjoy building scalable applications and working with data-driven solutions, focused on clean architecture, performance and maintainable code."
     },
     "approach": {
       "title": "My Approach",
-      "description": "I consider myself a very social person, passionate about new relationships and clear communication. I enjoy daily interaction in work teams, both professionally and humanly. I value constructive criticism to keep growing."
+      "description": "I'm part of a community of practice where we share knowledge about new technologies, automation, software architecture and data management best practices."
     },
     "passion": {
       "title": "My Passion",
-      "description": "I am very extroverted and open to new challenges in search of constant growth. My training includes more than 700 hours of practice at Henry's Bootcamp, specializing in React.js, Node.js and modern technologies."
+      "description": "I believe continuous improvement is essential to being a strong developer. I enjoy sharing what I know, and today I'm deepening my knowledge of Python, FastAPI and LangChain to bring AI into my products."
     },
     "stats": {
-      "years": "Years",
+      "years": "Years of experience",
       "fullStack": "Full Stack Developer"
     },
     "values": {
-      "title": "My Values",
+      "title": "How I work",
       "communication": {
         "title": "Clear Communication",
-        "description": "I am passionate about new relationships and transparent communication. I believe in the power of daily exchange in work teams."
+        "description": "I believe in transparent communication and daily exchange within work teams."
       },
       "codeQuality": {
         "title": "Code Quality",
-        "description": "Committed to code quality and long-term scalability of applications. Every detail matters."
+        "description": "Code that is easy to read, with clear responsibilities and simple to change when requirements change."
       },
       "growth": {
         "title": "Constant Growth",
-        "description": "I am very extroverted and value constructive criticism. Always open to new challenges to keep growing professionally."
+        "description": "Always open to new challenges and to learning from feedback to keep growing professionally."
       }
     }
   },
   "skills": {
-    "title": "My Creative Arsenal",
-    "subtitle": "The tools I use to create digital magic",
+    "title": "My stack",
+    "subtitle": "What I work with every day.",
     "react": {
-      "name": "React & React Native",
-      "description": "Modern frontend and mobile development"
+      "name": "React, Next.js & React Native",
+      "description": "Web and mobile interfaces, with lazy loading and code splitting"
     },
     "javascript": {
-      "name": "JavaScript & TypeScript",
-      "description": "Robust and typed code"
+      "name": "TypeScript & JavaScript",
+      "description": "Robust, typed and maintainable code"
     },
     "nodejs": {
-      "name": "Node.js & Backend",
-      "description": "Scalable APIs and services"
+      "name": "NestJS & Node.js",
+      "description": "REST APIs, microservices and event-driven communication with Kafka"
     },
     "database": {
-      "name": "MongoDB & Firebase",
-      "description": "Modern databases"
+      "name": "PostgreSQL, MySQL & Redis",
+      "description": "TypeORM, query optimization and caching strategies"
     },
     "tools": {
-      "name": "Git & Cypress",
-      "description": "Version control and testing"
+      "name": "Testing & DevOps",
+      "description": "Docker, Jest, Cypress, Swagger, Storybook and CI/CD"
     },
-    "teamwork": {
-      "name": "Teamwork",
-      "description": "Communication and collaboration"
+    "ai": {
+      "name": "AI & Python",
+      "description": "LLMs via API, RAG and FastAPI, continuously learning"
+    },
+    "reliability": {
+      "name": "Reliability & Performance",
+      "description": "Retries, idempotency, rate limiting and caching"
     }
   },
   "projects": {
-    "title": "My Creations",
-    "subtitle": "Each project is a unique story of creativity, code and passion",
-    "featured": "⭐ Featured",
+    "title": "Work",
+    "subtitle": "A few projects I've worked on.",
+    "argutti": {
+      "title": "Metalúrgica Argutti",
+      "description": "Corporate website for a metalworking company in San Pedro, Buenos Aires, that builds agricultural machinery and custom parts. Responsive design with services and contact details."
+    },
+    "taller": {
+      "title": "Taller App",
+      "description": "Mobile app (Android and iOS) for an auto repair shop: job and customer tracking, appointments with WhatsApp reminders, quotes, payments and balance. Flutter client with a NestJS + PostgreSQL API."
+    },
+    "visit": "Visit site",
     "earthAmbiental": {
       "title": "Earth Ambiental",
-      "description": "Complete e-commerce platform with React, Next.js and Stripe"
+      "description": "Website for an environmental engineering company, built with React and Next.js."
     }
   },
   "contact": {
     "title": "Let's work together!",
     "subtitle": "Do you have a project in mind? I'd love to hear about it",
-    "ready": "Ready to start?",
-    "description": "I'm available for freelance projects and remote work opportunities"
+    "ready": "Ready to start?"
   },
   "footer": {
-    "copyright": "© 2024 Francisco Developer. Made with ❤️ and lots of coffee"
+    "copyright": "© {{year}} Francisco Porta. Made with ❤️ and lots of coffee"
   }
-} 
+}

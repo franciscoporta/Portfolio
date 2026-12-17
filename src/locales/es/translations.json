@@ -3,12 +3,13 @@
     "home": "Inicio",
     "about": "Sobre mí",
     "skills": "Skills",
-    "projects": "Proyectos"
+    "projects": "Proyectos",
+    "contact": "Contacto"
   },
   "hero": {
-    "creative": "Creativo",
-    "subtitle": "Digital Developer",
-    "description": "Desarrollador Full Stack orientado al Front End con más de 2 años de experiencia. Especializado en React, Node.js y tecnologías modernas. Comprometido con la calidad del código y el trabajo en equipo.",
+    "creative": "Francisco Porta",
+    "subtitle": "Full Stack Developer",
+    "description": "Full Stack Developer desde 2021, con foco en React, TypeScript y NestJS. Diseño APIs, microservicios y frontends escalables, e integro LLMs por API y RAG en productos reales.",
     "tags": {
       "innovative": "✨ Innovador",
       "fast": "🚀 Rápido",
@@ -21,84 +22,95 @@
     }
   },
   "about": {
-    "title": "Mi Historia",
-    "subtitle": "Más que código, creo experiencias que transforman ideas en realidad digital",
+    "title": "Quién soy",
+    "subtitle": "Desarrollador full stack, con foco en producto y código mantenible.",
     "mission": {
       "title": "Mi Misión",
-      "description": "Como desarrollador Full Stack orientado al Front End, me comprometo con la calidad del código y la escalabilidad a largo plazo de las aplicaciones. Cada línea que escribo tiene un propósito: crear experiencias digitales que realmente importen y perduren."
+      "description": "Me gusta desarrollar aplicaciones escalables y trabajar con soluciones orientadas a datos, con foco en arquitectura limpia, performance y código mantenible."
     },
     "approach": {
       "title": "Mi Enfoque",
-      "description": "Me considero una persona muy social, apasionado por las nuevas relaciones y la comunicación clara. Disfruto del intercambio diario en equipos de trabajo, tanto profesional como humanamente. Valoro mucho las críticas constructivas para seguir creciendo."
+      "description": "Formo parte de una comunidad de práctica donde compartimos conocimiento sobre nuevas tecnologías, automatización, arquitectura de software y buenas prácticas de datos."
     },
     "passion": {
       "title": "Mi Pasión",
-      "description": "Soy muy extrovertido y estoy abierto a nuevos desafíos en busca de un crecimiento constante. Mi formación incluye más de 700 horas de práctica en el Bootcamp de Henry, especializándome en React.js, Node.js y tecnologías modernas."
+      "description": "Creo que la mejora continua es esencial para ser un buen desarrollador. Disfruto compartir lo que sé y hoy sigo profundizando en Python, FastAPI y LangChain para llevar la IA a mis productos."
     },
     "stats": {
-      "years": "Años",
+      "years": "Años de experiencia",
       "fullStack": "Full Stack Developer"
     },
     "values": {
-      "title": "Mis Valores",
+      "title": "Cómo trabajo",
       "communication": {
         "title": "Comunicación Clara",
-        "description": "Me apasionan las nuevas relaciones y la comunicación transparente. Creo en el poder del intercambio diario en equipos de trabajo."
+        "description": "Creo en la comunicación transparente y en el intercambio diario dentro de los equipos de trabajo."
       },
       "codeQuality": {
         "title": "Calidad del Código",
-        "description": "Comprometido con la calidad del código y la escalabilidad a largo plazo de las aplicaciones. Cada detalle importa."
+        "description": "Código fácil de leer, con responsabilidades claras y simple de modificar cuando cambian los requerimientos."
       },
       "growth": {
         "title": "Crecimiento Constante",
-        "description": "Soy muy extrovertido y valoro las críticas constructivas. Siempre abierto a nuevos desafíos para seguir creciendo profesionalmente."
+        "description": "Siempre abierto a nuevos desafíos y a aprender de las críticas para seguir creciendo profesionalmente."
       }
     }
   },
   "skills": {
-    "title": "Mi Arsenal Creativo",
-    "subtitle": "Las herramientas que uso para crear magia digital",
+    "title": "Mi stack",
+    "subtitle": "Con lo que trabajo todos los días.",
     "react": {
-      "name": "React & React Native",
-      "description": "Desarrollo frontend y móvil moderno"
+      "name": "React, Next.js & React Native",
+      "description": "Interfaces web y móvil, con lazy loading y code splitting"
     },
     "javascript": {
-      "name": "JavaScript & TypeScript",
-      "description": "Código robusto y tipado"
+      "name": "TypeScript & JavaScript",
+      "description": "Código robusto, tipado y fácil de mantener"
     },
     "nodejs": {
-      "name": "Node.js & Backend",
-      "description": "APIs y servicios escalables"
+      "name": "NestJS & Node.js",
+      "description": "APIs REST, microservicios y comunicación por eventos con Kafka"
     },
     "database": {
-      "name": "MongoDB & Firebase",
-      "description": "Bases de datos modernas"
+      "name": "PostgreSQL, MySQL & Redis",
+      "description": "TypeORM, optimización de consultas y estrategias de caché"
     },
     "tools": {
-      "name": "Git & Cypress",
-      "description": "Control de versiones y testing"
+      "name": "Testing & DevOps",
+      "description": "Docker, Jest, Cypress, Swagger, Storybook y CI/CD"
     },
-    "teamwork": {
-      "name": "Trabajo en Equipo",
-      "description": "Comunicación y colaboración"
+    "ai": {
+      "name": "IA & Python",
+      "description": "LLMs por API, RAG y FastAPI, en aprendizaje continuo"
+    },
+    "reliability": {
+      "name": "Confiabilidad & Performance",
+      "description": "Reintentos, idempotencia, rate limiting y caching"
     }
   },
   "projects": {
-    "title": "Mis Creaciones",
-    "subtitle": "Cada proyecto es una historia única de creatividad, código y pasión",
-    "featured": "⭐ Destacado",
+    "title": "Trabajos",
+    "subtitle": "Algunos proyectos en los que trabajé.",
+    "argutti": {
+      "title": "Metalúrgica Argutti",
+      "description": "Sitio web institucional para una metalúrgica de San Pedro, Buenos Aires, que fabrica maquinaria agrícola y piezas a medida. Diseño responsivo con servicios y datos de contacto."
+    },
+    "taller": {
+      "title": "Taller App",
+      "description": "App móvil (Android e iOS) para un taller mecánico: seguimiento de trabajos y clientes, turnos con recordatorios por WhatsApp, presupuestos, cobros y balance. Flutter en el cliente y API NestJS con PostgreSQL."
+    },
+    "visit": "Ver sitio",
     "earthAmbiental": {
       "title": "Earth Ambiental",
-      "description": "Plataforma completa de comercio electrónico con React, Next.js y Stripe"
+      "description": "Sitio web para una empresa de ingeniería ambiental, desarrollado con React y Next.js."
     }
   },
   "contact": {
     "title": "¡Trabajemos juntos!",
     "subtitle": "¿Tienes un proyecto en mente? Me encantaría escuchar sobre él",
-    "ready": "¿Listo para empezar?",
-    "description": "Estoy disponible para proyectos freelance y oportunidades de trabajo remoto"
+    "ready": "¿Listo para empezar?"
   },
   "footer": {
-    "copyright": "© 2024 Francisco Developer. Hecho con ❤️ y mucho café"
+    "copyright": "© {{year}} Francisco Porta. Hecho con ❤️ y mucho café"
   }
-} 
+}
